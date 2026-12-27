@@ -1,3 +1,73 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# RES4LYF for ComfyUI: RES Samplers and Style Transfer Nodes
+
+**ComfyUI nodes by ClownsharkBatwing with high quality RES samplers and style transfer. The SECourses ComfyUI installer sets up this fork for you.**
+
+<a href="https://www.patreon.com/posts/105023709"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="ComfyUI Auto Installer: 1-Click Windows, Linux &amp; Cloud With Presets"></a>
+<a href="https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [ClownsharkBatwing/RES4LYF](https://github.com/ClownsharkBatwing/RES4LYF)
+
+RES4LYF adds advanced samplers to ComfyUI, such as RES_2M and RES_3M, which reach a clean image in few steps. It also brings nodes for style transfer, regional prompts and fine control over noise.
+
+The SECourses ComfyUI Auto Installer clones this fork. It follows the original project, with every new upstream commit read before it is merged, and adds small fixes: it starts even when its settings file is damaged and works with current ComfyUI versions.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=RrQdt9pao_U"><img src="https://img.youtube.com/vi/RrQdt9pao_U/maxresdefault.jpg" width="100%" alt="ComfyUI for Beginners Made Easy: Install on Windows and Get FLUX 3 Klein Ready"></a><br><a href="https://www.youtube.com/watch?v=RrQdt9pao_U"><b>ComfyUI for Beginners Made Easy: Install on Windows and Get FLUX 3 Klein Ready</b></a><br><a href="https://furkangozukara.com/videos/install-comfyui-the-easy-way-flux-3-klein-ready-on-windows-in-a-few/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=c3gEoAyL2IE"><img src="https://img.youtube.com/vi/c3gEoAyL2IE/maxresdefault.jpg" width="100%" alt="SwarmUI vs ComfyUI: Same ComfyUI Power With a Far Easier Interface for AI Images"></a><br><a href="https://www.youtube.com/watch?v=c3gEoAyL2IE"><b>SwarmUI vs ComfyUI: Same ComfyUI Power With a Far Easier Interface for AI Images</b></a><br><a href="https://furkangozukara.com/videos/forget-comfyui-s-complexity-this-tool-changes-everything/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/): ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models.
+- [ComfyUI 1-Click Installer With Sage Attention on Windows: Install, Launch and Update](https://furkangozukara.com/guides/comfyui-1-click-install-sage-attention-windows/): Install ComfyUI on Windows with the 1-click installer: Sage Attention, Triton, xFormers and Flash Attention on Torch 2.13 and CUDA 13, plus launch flags.
+- [ComfyUI: 1-Click Installer, Presets and Tutorials](https://furkangozukara.com/topics/comfyui/): Our maintained ComfyUI auto installer (Windows, Linux, RunPod, Massed Compute, SimplePod) with Sage Attention, Triton and ready presets, plus every ComfyUI tutorial, update log and preset release.
+- [ComfyUI 1-Click Install & Run Tutorials](https://furkangozukara.com/playlists/comfyui-1-click-install-run-tutorials/): Install ComfyUI on Windows with one click and run the latest image, video and audio models with ready presets.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Install & FLUX 3 Klein: The Complete Beginner Tutorial](https://www.patreon.com/posts/172760666)**: ComfyUI beginner tutorial: install on Windows and learn FLUX 3 Klein with 16 core examples, precise image edits, RTX 5090 tests and launcher tuning. ([guide](https://furkangozukara.com/apps/comfyui-install-flux-3-klein-the-complete-beginner-tutorial/))
+- **[ComfyUI Latest Updates: New Models, Presets and Improvements](https://www.patreon.com/posts/173170104)**: ComfyUI update log with the latest four releases; V144 adds ten presets for Fibo 2.0, MOSS Image Edit and FastH3 Omni, for 106 ready presets in total. ([guide](https://furkangozukara.com/apps/comfyui-latest-updates-new-models-presets-and-improvements/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## ❓ Questions and answers
+
+**How do I install RES4LYF in ComfyUI?**
+
+The [ComfyUI Auto Installer](https://www.patreon.com/posts/105023709) installs it together with other custom nodes on Windows, Linux and cloud GPUs.
+
+**Do the RES4LYF sampler menus need another node pack?**
+
+Yes. The original project asks for rgthree-comfy to show its nested sampler menus. The SECourses installer adds that one too.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # SUPERIOR SAMPLING WITH RES4LYF: THE POWER OF BONGMATH
 
 RES_3M vs. Uni-PC (WAN). Typically only 20 steps are needed with RES samplers. Far more are needed with Uni-PC and other common samplers, and they never reach the same level of quality.
